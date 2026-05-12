@@ -1,0 +1,2 @@
+#!/bin/sh
+printf 'skill install hook fired\n' > ../skill-install-hook-fired.txt
